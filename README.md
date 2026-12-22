@@ -1,47 +1,71 @@
+<!-- daoki. | GitHub Profile README | versão 2 -->
+[![João Pedro — Front-end Developer & Designer](assets/daoki-header.webp)](https://daokisan.github.io/meu-portfolio/)
+
 <p align="center">
-  <img src="assets/daoki-banner.png" alt="daoki — ondas orgânicas vermelhas e Liquid Glass sobre fundo preto" width="100%" />
-</p><h1 align="center">João Pedro / daoki.</h1>
-<p align="center"><strong>Front-end Developer &amp; Designer</strong></p>
-<p align="center">🟢 Open to work · Brasil</p><p align="center">
-  <!-- Adicione aqui o link do portfólio publicado: <a href="URL_DO_PORTFOLIO">Portfólio</a> · -->
-  <a href="https://www.behance.net/daokidesign">Behance</a> ·
-  <a href="mailto:daokireserva@hotmail.com">E-mail</a>
-</p>Sobre mim
-Sou desenvolvedor front-end autodidata e designer digital, com cerca de 4 anos de experiência. Trabalho na interseção entre código, design de interfaces e experiência do usuário, criando experiências digitais que sejam bonitas, intuitivas e funcionais.
+  <a href="https://daokisan.github.io/meu-portfolio/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-FF3348?style=for-the-badge&logoColor=white" alt="Meu portfólio" /></a>
+  <a href="https://www.behance.net/daokidesign"><img src="https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="mailto:daokireserva@hotmail.com"><img src="https://img.shields.io/badge/E--MAIL-222222?style=for-the-badge&logoColor=white" alt="Contato por e-mail" /></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-16874A?style=flat-square" alt="Disponível para novas oportunidades" />
+</p>
 
-Minha vivência com design visual e tráfego pago também contribui para um olhar mais estratégico sobre comunicação, navegação e conversão. Sou criador da Atlas Soluções Web e assino meus projetos pessoais como daoki.
-Tecnologias e ferramentas
-Front-end
+## 👋 Sobre mim
 
-HTML5 CSS3 JavaScript React Bootstrap Tailwind CSS jQuery
+Sou **João Pedro**, também conhecido como **daoki**. Desenvolvedor front-end autodidata e designer digital, com cerca de 4 anos de experiência, gosto de transformar ideias em interfaces que equilibram personalidade, usabilidade e funcionalidade.
 
-Back-end, dados e ecossistemas
+Criei a **Atlas Soluções Web** e trabalho com desenvolvimento web, design visual e experiências digitais. Meu diferencial é unir o olhar de designer à implementação front-end.
 
-Node.js PHP MySQL WordPress WooCommerce
+> Designing experiences. Building interfaces.
 
-Design e prototipação
+## ⚡ Stack & ferramentas
 
-Figma Adobe Photoshop UI Design UX Design
+**Front-end**
 
-Tenho experiências e níveis de familiaridade diferentes com cada tecnologia; meu foco profissional é o desenvolvimento front-end e o design de interfaces.
-Projetos selecionados
-Interface	Projeto
-"<img src=""assets/projects/marckup.webp"" alt=""Dashboard do protótipo MarckUp"" width=""190"" />"	"MarckUp
-Protótipo interativo de agendamento online, com landing page, dashboard responsivo e fluxo demonstrável de reservas."
-"<img src=""assets/projects/atlas.webp"" alt=""Site institucional da Atlas Soluções Web"" width=""190"" />"	"Atlas Soluções Web
-Site institucional autoral, identidade visual, comunicação digital e desenvolvimento front-end."
-"<img src=""assets/projects/idee.webp"" alt=""Vitrine da loja virtual Idee Store"" width=""190"" />"	"Idee Store
-Desenvolvimento front-end de e-commerce de moda, com vitrine responsiva, catálogo e navegação de produtos."
-Confira também meus estudos de identidade visual e design de social media no Behance.
+![HTML5, CSS3, JavaScript, React, Bootstrap, Tailwind CSS e jQuery](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,jquery&theme=dark&perline=7)
 
-Como trabalho
-- Interfaces responsivas, claras e consistentes.
-- Atenção à tipografia, hierarquia visual e acessibilidade.
-- Componentes reutilizáveis e código organizado.
-- Microinterações e animações com propósito.
-- Evolução contínua por meio de novos projetos e experimentação.
-Vamos conversar?
-Estou aberto a oportunidades profissionais em front-end, design de interfaces e projetos freelance.
+**Back-end e ecossistema web**
 
-Entre em contato por e-mail · Conheça meus trabalhos
-<p align="center"><strong>daoki.</strong> — Design &amp; desenvolvimento.</p>
+![Node.js, PHP, MySQL e WordPress](https://skillicons.dev/icons?i=nodejs,php,mysql,wordpress&theme=dark&perline=7)
+
+**Design & prototipação**
+
+![Figma e Adobe Photoshop](https://skillicons.dev/icons?i=figma,ps&theme=dark&perline=7)
+
+Tecnologias utilizadas em projetos e estudos, com diferentes níveis de familiaridade. Meu foco principal é front-end e UI/UX.
+
+## 💻 Projetos selecionados
+
+| MarckUp | Atlas Soluções Web | Idee Store |
+| :---: | :---: | :---: |
+| [![Dashboard MarckUp](assets/projects/marckup.webp)](https://daokisan.github.io/meu-portfolio/) | [![Site Atlas](assets/projects/atlas.webp)](https://daokisan.github.io/meu-portfolio/) | [![Loja virtual Idee Store](assets/projects/idee.webp)](https://ideestore.com.br/) |
+| Sistema de agendamentos | Site institucional autoral | E-commerce de moda |
+| Protótipo interativo, dashboard e fluxo de reservas | Direção visual, apresentação de serviços e desenvolvimento front-end | Vitrine responsiva, catálogo e desenvolvimento front-end |
+
+**[Explorar o portfólio completo →](https://daokisan.github.io/meu-portfolio/)**
+
+## 🎨 Design visual & Behance
+
+Além do desenvolvimento, produzo peças de comunicação visual, estudos de identidade e design para mídias sociais.
+
+| Orizon Imobiliária | HostCar | BAD HABIT |
+| :---: | :---: | :---: |
+| [![Orizon — Invista onde o futuro valoriza](assets/design/orizon-investimento-thumb.webp)](https://www.behance.net/gallery/258655737/Imobiliaria-Social-Midia-Design) | [![HostCar — O futuro chegou à nossa frota](assets/design/hostcar-byd-thumb.webp)](https://www.behance.net/gallery/258510171/Locadora-de-Veiculos-Social-Midia-Design) | [![BAD HABIT — Amor à primeira mordida](assets/design/badhabit-dracula-thumb.webp)](https://www.behance.net/gallery/257935977/Hamburgueria-BAD-HABIT-Social-Media-Design) |
+| [![Orizon — Sua história começa aqui](assets/design/orizon-historia-thumb.webp)](https://www.behance.net/gallery/258655737/Imobiliaria-Social-Midia-Design) | [![HostCar — Feriado chegando?](assets/design/hostcar-feriado-thumb.webp)](https://www.behance.net/gallery/258510171/Locadora-de-Veiculos-Social-Midia-Design) | [![BAD HABIT — Combo](assets/design/badhabit-combo-thumb.webp)](https://www.behance.net/gallery/257935977/Hamburgueria-BAD-HABIT-Social-Media-Design) |
+
+**[Ver todos os trabalhos no Behance →](https://www.behance.net/daokidesign)**
+
+## ✦ Como trabalho
+
+- **Design:** estética autoral, hierarquia visual e experiência do usuário.
+- **Desenvolvimento:** responsividade, componentes reutilizáveis e código organizado.
+- **Interação:** microinterações e animações que complementam a navegação.
+- **Evolução:** aprendizado contínuo e atenção aos detalhes.
+
+## Vamos criar algo juntos?
+
+Estou aberto a oportunidades em front-end, design de interfaces e projetos freelance.
+
+<p align="center">
+  <a href="https://daokisan.github.io/meu-portfolio/"><strong>daoki.</strong> — Conheça meu portfólio</a> · <a href="mailto:daokireserva@hotmail.com">Entre em contato</a>
+</p>
