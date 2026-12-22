@@ -1,73 +1,47 @@
-<img align="right" height="590em" src="https://raw.githubusercontent.com/gist/Daokisan/5e4383bb4928389efd84f325724ff767/raw/db7ea27abd3b25ccb590788beddb01f80454ad41/githubcard.svg"/>
-<h1 align="left">Olá <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="30px">, Eu sou o Daoki</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=daokisan&color=yellow" alt="Profile views" /> </p>
+<p align="center">
+  <img src="assets/daoki-banner.png" alt="daoki — ondas orgânicas vermelhas e Liquid Glass sobre fundo preto" width="100%" />
+</p><h1 align="center">João Pedro / daoki.</h1>
+<p align="center"><strong>Front-end Developer &amp; Designer</strong></p>
+<p align="center">🟢 Open to work · Brasil</p><p align="center">
+  <!-- Adicione aqui o link do portfólio publicado: <a href="URL_DO_PORTFOLIO">Portfólio</a> · -->
+  <a href="https://www.behance.net/daokidesign">Behance</a> ·
+  <a href="mailto:daokireserva@hotmail.com">E-mail</a>
+</p>Sobre mim
+Sou desenvolvedor front-end autodidata e designer digital, com cerca de 4 anos de experiência. Trabalho na interseção entre código, design de interfaces e experiência do usuário, criando experiências digitais que sejam bonitas, intuitivas e funcionais.
 
-- 🔥 Desenvolvedor Front End
+Minha vivência com design visual e tráfego pago também contribui para um olhar mais estratégico sobre comunicação, navegação e conversão. Sou criador da Atlas Soluções Web e assino meus projetos pessoais como daoki.
+Tecnologias e ferramentas
+Front-end
 
-- 💬 Me pergunte sobre **JavaScript, HTML, CSS, SQL, Node.JS, React, PHP, Bootstrap, Ui & Ux**
+HTML5 CSS3 JavaScript React Bootstrap Tailwind CSS jQuery
 
-  
+Back-end, dados e ecossistemas
 
+Node.js PHP MySQL WordPress WooCommerce
 
-<br><br>
+Design e prototipação
 
-## 🛠 &nbsp;Tech Stack
+Figma Adobe Photoshop UI Design UX Design
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![PHP](https://img.shields.io/badge/-PHP-05122A?style=flat&logo=php)&nbsp;
+Tenho experiências e níveis de familiaridade diferentes com cada tecnologia; meu foco profissional é o desenvolvimento front-end e o design de interfaces.
+Projetos selecionados
+Interface	Projeto
+"<img src=""assets/projects/marckup.webp"" alt=""Dashboard do protótipo MarckUp"" width=""190"" />"	"MarckUp
+Protótipo interativo de agendamento online, com landing page, dashboard responsivo e fluxo demonstrável de reservas."
+"<img src=""assets/projects/atlas.webp"" alt=""Site institucional da Atlas Soluções Web"" width=""190"" />"	"Atlas Soluções Web
+Site institucional autoral, identidade visual, comunicação digital e desenvolvimento front-end."
+"<img src=""assets/projects/idee.webp"" alt=""Vitrine da loja virtual Idee Store"" width=""190"" />"	"Idee Store
+Desenvolvimento front-end de e-commerce de moda, com vitrine responsiva, catálogo e navegação de produtos."
+Confira também meus estudos de identidade visual e design de social media no Behance.
 
+Como trabalho
+- Interfaces responsivas, claras e consistentes.
+- Atenção à tipografia, hierarquia visual e acessibilidade.
+- Componentes reutilizáveis e código organizado.
+- Microinterações e animações com propósito.
+- Evolução contínua por meio de novos projetos e experimentação.
+Vamos conversar?
+Estou aberto a oportunidades profissionais em front-end, design de interfaces e projetos freelance.
 
-
-<br><br>
-
-## ⚙️ &nbsp;GitHub Analytics
-
-<p align="left">
-<img width="530em" src="https://github-readme-stats.vercel.app/api?username=daokisan&show_icons=true&theme=dark" alt="Daoki Status"/>
-<img width="530em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daokisan&layout=compact&theme=dark" alt="Daoki Linguagemns"/>
-</p>
-
-
-<br><br>
-
-## Contato
-
-<p align="left" style="background:yellow">
-<a href="https://codepen.io/daokisan" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/-daokisan-05122A?style=flat&logo=codepen" alt="codepen"/>
-</a>
-<a href="https://www.linkedin.com/in/devdaoki/" target="_blank">
-  <img align="center" src="https://img.shields.io/badge/-devdaoki-05122A?style=flat&logo=linkedin" alt="linkedin"/>
-</a>
-<a href="https://instagram.com/daokley" target="_blank">
- <img align="center" src="https://img.shields.io/badge/-daokley-05122A?style=flat&logo=instagram" alt="instagram"/>
-</a>
-
-</p>
-
-<!--
-
-<img width="490em" src="https://github-readme-twitter-gazf.vercel.app/api?id=daokisan&layout=wide&show_reply=off&show_retweet=off" />
-
-
-**maykbrito/maykbrito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Entre em contato por e-mail · Conheça meus trabalhos
+<p align="center"><strong>daoki.</strong> — Design &amp; desenvolvimento.</p>
